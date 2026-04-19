@@ -4,6 +4,9 @@ A desktop practice tool for the **B/C button accordion** (Irish traditional musi
 
 It reads a tunebook in ABC notation, shows notes scrolling on a treble staff, coaches your bass/chord hand, and scores your MIDI input in real time.
 
+Example of the UI
+<img width="1012" height="732" alt="image" src="https://github.com/user-attachments/assets/1d36c516-df4a-41c7-bfad-e817dc120568" />
+
 ---
 
 ## Features
